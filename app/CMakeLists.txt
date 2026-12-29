@@ -100,7 +100,10 @@ set(VULKAN_SHADER_HEADERS
         "${ANDROID_CPP_DIR}/renderer/VulkanSurfacePresenterFragmentShaderData.h"
 )
 
-if (CMAKE_HOST_WIN32)
+if (DEFINED ENV{MELON_BASH})
+    # Lets a build machine use a bash that is not in the default Git location.
+    set(MELON_BASH "$ENV{MELON_BASH}")
+elseif (CMAKE_HOST_WIN32)
     set(MELON_BASH "C:/Program Files/Git/bin/bash.exe")
 else()
     set(MELON_BASH bash)
