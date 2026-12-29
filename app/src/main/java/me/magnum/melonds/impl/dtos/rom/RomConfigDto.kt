@@ -24,6 +24,10 @@ data class RomConfigDto(
     val customName: String? = null,
     @SerializedName(value = "useHgEngineFix", alternate = ["useHgInputWorkaround"])
     val useHgEngineFix: Boolean? = null,
+    @SerializedName("disableJitBranchOptimizations")
+    val disableJitBranchOptimizations: Boolean? = null,
+    @SerializedName("disableJitFastMemory")
+    val disableJitFastMemory: Boolean? = null,
     @SerializedName("inputMode")
     val inputMode: RomInputMode? = null,
     @SerializedName("customControllerConfiguration")
@@ -57,6 +61,8 @@ data class RomConfigDto(
                 RomGbaSlotConfigDto.fromModel(romConfig.gbaSlotConfig),
                 romConfig.customName,
                 romConfig.useHgEngineFix,
+                romConfig.disableJitBranchOptimizations,
+                romConfig.disableJitFastMemory,
                 romConfig.inputMode,
                 romConfig.customControllerConfiguration?.let { ControllerConfigurationDto.fromControllerConfiguration(it) },
                 romConfig.videoRenderer,
@@ -80,6 +86,8 @@ data class RomConfigDto(
             gbaSlotConfig.toModel(),
             customName = customName,
             useHgEngineFix = useHgEngineFix ?: false,
+            disableJitBranchOptimizations = disableJitBranchOptimizations ?: false,
+            disableJitFastMemory = disableJitFastMemory ?: false,
             inputMode = inputMode ?: RomInputMode.GLOBAL,
             customControllerConfiguration = customControllerConfiguration?.toControllerConfiguration(),
             videoRenderer = videoRenderer,

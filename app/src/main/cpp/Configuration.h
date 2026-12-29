@@ -120,6 +120,8 @@ typedef struct
     bool showBootScreen;
     bool useJit;
     bool hgEngineFixEnabled;
+    bool jitBranchOptimizationsEnabled;
+    bool jitFastMemoryEnabled;
     int consoleType;
     AudioSettings audioSettings;
     int rewindEnabled;

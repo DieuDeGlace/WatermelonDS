@@ -27,6 +27,8 @@ data class EmulatorConfiguration(
         val rewindWindowSeconds: Int,
         val useJit: Boolean,
         val hgEngineFixEnabled: Boolean,
+        val jitBranchOptimizationsEnabled: Boolean,
+        val jitFastMemoryEnabled: Boolean,
         val consoleType: ConsoleType,
         val soundEnabled: Boolean,
         val audioInterpolation: AudioInterpolation,

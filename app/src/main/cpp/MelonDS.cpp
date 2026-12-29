@@ -316,8 +316,8 @@ namespace MelonDSAndroid
             JITArgs effectiveJit{};
             effectiveJit.MaxBlockSize = 32;
             effectiveJit.LiteralOptimizations = true;
-            effectiveJit.BranchOptimizations = true;
-            effectiveJit.FastMemory = true;
+            effectiveJit.BranchOptimizations = configuration.jitBranchOptimizationsEnabled;
+            effectiveJit.FastMemory = configuration.jitFastMemoryEnabled;
             effectiveJit.HgEngineFix = configuration.hgEngineFixEnabled;
 
             const bool jitEnabled = args.JIT.has_value();

@@ -563,6 +563,8 @@
     <string name="label_rom_config_console">Boot system</string>
     <string name="label_rom_config_custom_name">ROM display name</string>
     <string name="label_rom_config_hg_engine_fix">Use hg-engine fix</string>
+    <string name="label_rom_config_disable_jit_branch_optimizations">Disable JIT branch optimizations</string>
+    <string name="label_rom_config_disable_jit_fast_memory">Disable JIT fast memory</string>
     <string name="label_rom_config_input_mode">Controller mapping</string>
     <string name="label_rom_config_custom_input_mapping">Custom key mapping</string>
     <string name="label_rom_config_gba_slot">GBA slot</string>

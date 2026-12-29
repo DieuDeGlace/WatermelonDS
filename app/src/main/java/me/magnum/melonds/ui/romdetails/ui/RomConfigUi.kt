@@ -321,6 +321,16 @@ private fun Content(
                 isOn = romConfig.useHgEngineFix,
                 onToggle = { onConfigUpdate(RomConfigUpdateEvent.UseHgEngineFixUpdate(it)) },
             )
+            ConfigToggleRow(
+                title = stringResource(R.string.label_rom_config_disable_jit_branch_optimizations),
+                isOn = romConfig.disableJitBranchOptimizations,
+                onToggle = { onConfigUpdate(RomConfigUpdateEvent.DisableJitBranchOptimizationsUpdate(it)) },
+            )
+            ConfigToggleRow(
+                title = stringResource(R.string.label_rom_config_disable_jit_fast_memory),
+                isOn = romConfig.disableJitFastMemory,
+                onToggle = { onConfigUpdate(RomConfigUpdateEvent.DisableJitFastMemoryUpdate(it)) },
+            )
         }
 
         ConfigSection(title = stringResource(R.string.label_rom_config_video)) {

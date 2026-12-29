@@ -21,6 +21,8 @@ data class RomConfigUiModel(
     val gbaSlotConfig: RomGbaSlotConfigUiModel = RomGbaSlotConfigUiModel(),
     val customName: String? = null,
     val useHgEngineFix: Boolean = false,
+    val disableJitBranchOptimizations: Boolean = false,
+    val disableJitFastMemory: Boolean = false,
     val inputMode: RomInputMode = RomInputMode.GLOBAL,
     val videoRenderer: VideoRenderer? = null,
     val globalVideoRenderer: VideoRenderer = VideoRenderer.SOFTWARE,

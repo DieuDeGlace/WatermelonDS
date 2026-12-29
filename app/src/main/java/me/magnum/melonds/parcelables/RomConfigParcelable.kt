@@ -27,6 +27,8 @@ class RomConfigParcelable : Parcelable {
             gbaSlotConfig = parcel.parcelable<RomGbaSlotConfigParcelable>()!!.gbaSlotConfig,
             customName = parcel.readString(),
             useHgEngineFix = parcel.readByte().toInt() != 0,
+            disableJitBranchOptimizations = parcel.readByte().toInt() != 0,
+            disableJitFastMemory = parcel.readByte().toInt() != 0,
             inputMode = RomInputMode.entries[parcel.readInt()],
             customControllerConfiguration = parcel.parcelable<ControllerConfigurationParcelable>()?.controllerConfiguration,
             videoRenderer = parcel.readNullableEnum(VideoRenderer.entries),
@@ -47,6 +49,8 @@ class RomConfigParcelable : Parcelable {
         dest.writeParcelable(RomGbaSlotConfigParcelable(romConfig.gbaSlotConfig), 0)
         dest.writeString(romConfig.customName)
         dest.writeByte((if (romConfig.useHgEngineFix) 1 else 0).toByte())
+        dest.writeByte((if (romConfig.disableJitBranchOptimizations) 1 else 0).toByte())
+        dest.writeByte((if (romConfig.disableJitFastMemory) 1 else 0).toByte())
         dest.writeInt(romConfig.inputMode.ordinal)
         dest.writeParcelable(romConfig.customControllerConfiguration?.let { ControllerConfigurationParcelable(it) }, 0)
         dest.writeNullableEnum(romConfig.videoRenderer)

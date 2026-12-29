@@ -499,8 +499,8 @@ std::optional<std::unique_ptr<NDSArgs>> BuildArgsFromConfiguration(const Emulato
     JITArgs _jitArgs {
         .MaxBlockSize = 32,
         .LiteralOptimizations = true,
-        .BranchOptimizations = true,
-        .FastMemory = true,
+        .BranchOptimizations = configuration.jitBranchOptimizationsEnabled,
+        .FastMemory = configuration.jitFastMemoryEnabled,
         .HgEngineFix = configuration.hgEngineFixEnabled,
     };
     auto jitArgs = configuration.useJit ? std::make_optional(_jitArgs) : std::nullopt;

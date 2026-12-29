@@ -12,6 +12,8 @@ data class RomConfig(
     val gbaSlotConfig: RomGbaSlotConfig = RomGbaSlotConfig.None,
     val customName: String? = null,
     val useHgEngineFix: Boolean = false,
+    val disableJitBranchOptimizations: Boolean = false,
+    val disableJitFastMemory: Boolean = false,
     val inputMode: RomInputMode = RomInputMode.GLOBAL,
     val customControllerConfiguration: ControllerConfiguration? = null,
     val videoRenderer: VideoRenderer? = null,

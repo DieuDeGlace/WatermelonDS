@@ -356,7 +356,9 @@ class SharedPreferencesSettingsRepository(
             getRewindPeriod(),
             getRewindWindow(),
             isJitEnabled(),
-            false,
+            false, // hg-engine fix, set per game
+            true, // JIT branch optimizations, set per game
+            true, // JIT fast memory, set per game
             consoleType,
             isSoundEnabled(),
             getAudioInterpolation(),

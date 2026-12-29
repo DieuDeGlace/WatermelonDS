@@ -42,6 +42,8 @@ class RomDetailsUiMapper(
             customName = romConfig.customName,
             iconSource = romConfig.iconSource,
             useHgEngineFix = romConfig.useHgEngineFix,
+            disableJitBranchOptimizations = romConfig.disableJitBranchOptimizations,
+            disableJitFastMemory = romConfig.disableJitFastMemory,
             inputMode = romConfig.inputMode,
             videoRenderer = romConfig.videoRenderer,
             globalVideoRenderer = globalVideoRenderer,

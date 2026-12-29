@@ -137,6 +137,8 @@ class RomDetailsViewModel @Inject constructor(
             is RomConfigUpdateEvent.RuntimeConsoleUpdate -> currentRomConfig.copy(runtimeConsoleType = event.newRuntimeConsole)
             is RomConfigUpdateEvent.RuntimeMicSourceUpdate -> currentRomConfig.copy(runtimeMicSource = event.newRuntimeMicSource)
             is RomConfigUpdateEvent.UseHgEngineFixUpdate -> currentRomConfig.copy(useHgEngineFix = event.enabled)
+            is RomConfigUpdateEvent.DisableJitBranchOptimizationsUpdate -> currentRomConfig.copy(disableJitBranchOptimizations = event.disabled)
+            is RomConfigUpdateEvent.DisableJitFastMemoryUpdate -> currentRomConfig.copy(disableJitFastMemory = event.disabled)
             is RomConfigUpdateEvent.InputModeUpdate -> currentRomConfig.copy(
                 inputMode = event.inputMode,
                 customControllerConfiguration = when {

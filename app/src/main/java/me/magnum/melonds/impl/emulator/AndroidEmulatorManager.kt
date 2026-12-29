@@ -790,6 +790,8 @@ class AndroidEmulatorManager(
             frameLimitSpeedMultiplier = if (emulatorSession.isRetroAchievementsHardcoreModeEnabled) 1.0f else baseConfiguration.frameLimitSpeedMultiplier,
             rtcOffsetMinutes = if (emulatorSession.isRetroAchievementsHardcoreModeEnabled) 0 else baseConfiguration.rtcOffsetMinutes,
             hgEngineFixEnabled = rom.config.useHgEngineFix,
+            jitBranchOptimizationsEnabled = !rom.config.disableJitBranchOptimizations,
+            jitFastMemoryEnabled = !rom.config.disableJitFastMemory,
             consoleType = consoleType,
             micSource = getRomOptionOrDefault(rom.config.runtimeMicSource, baseConfiguration.micSource),
             dsiWareAutoloadTitleId = rom.installedDsiWareTitleId ?: 0L,
